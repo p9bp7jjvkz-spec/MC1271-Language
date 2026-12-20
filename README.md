@@ -1,10 +1,10 @@
 # MC1271 Language 0.4.0
 
-[Signed x64 MSI](./MC1271-Languages-0.4.0-x64.msi) · [Portable ZIP](./MC1271-Language-0.4.0-Windows-x64.zip) · [Source ZIP](./MC1271-Language-0.4.0-Source.zip)
+[**Download Setup.exe**](./MC1271-Languages-0.4.0-Setup.exe) · [Standalone signed MSI](./MC1271-Languages-0.4.0-x64.msi) · [Portable ZIP](./MC1271-Language-0.4.0-Windows-x64.zip) · [Source ZIP](./MC1271-Language-0.4.0-Source.zip)
 
 ## Windows setup / 安装与卸载
 
-Install the signed Windows x64 MSI. This is an all-users Windows Installer package; Windows requests administrator approval when needed. Default path: `C:\Program Files\MC1271 STUDIO\MC1271 Languages`. The exact drive/path follows Windows' 64-bit Program Files directory. Requires .NET 10 Desktop Runtime x64 for Studio.
+Open the signed Windows x64 **Setup.exe**. It starts the same signed MSI locally; the standalone MSI remains available for manual or managed deployment. This is an all-users Windows Installer package; Windows requests administrator approval when needed. Default path: `C:\Program Files\MC1271 STUDIO\MC1271 Languages`. The exact drive/path follows Windows' 64-bit Program Files directory. Requires .NET 10 Desktop Runtime x64 for Studio.
 
 Use **Settings → Apps → Installed apps → MC1271 Languages → Uninstall**. Installation/repair/uninstall uses Windows Installer. Product metadata, supported file type and the custom protocol are registered by MSI and removed by its uninstall. The installer does not change PATH, import certificates, uninstall unrelated products, or delete your projects. Open a .mc1271 file with Studio from Windows' Open with picker if you already have a default handler.
 
@@ -35,6 +35,8 @@ ui.link("Project homepage", site);
 The CLI is available from the installation folder, not added to PATH. `build` still needs the .NET 10 SDK. On machines that do not trust the developer certificate chain, Windows may display a publisher warning; do not install a root certificate to bypass it.
 
 ## Source / 源码
+
+[EXE installer source](./MC1271-Languages-0.4.0-Setup-Source.zip).
 
 `pwsh -File ./build.ps1` builds the CLI/SDK and Studio and runs regression tests. See `Msi/` for the Windows Installer source. No production certificates or private keys are included.
 
