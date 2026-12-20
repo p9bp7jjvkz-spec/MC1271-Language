@@ -1,6 +1,17 @@
-# MC1271 Language 0.2.0
+# MC1271 Language 0.3.0
 
 English-syntax scripting language, C# embedding SDK, Studio editor, CLI tester, 3D mesh preview, and Windows EXE builder.
+
+**0.3 downloads / 下载**: [Windows installer](./MC1271-Language-0.3.0-Installer.zip) · [portable Windows](./MC1271-Language-0.3.0-Windows-x64.zip) · [source](./MC1271-Language-0.3.0-Source.zip) · [中文教程](./TUTORIAL-zh-CN.md) · [观看 78 秒教程](./MC1271-Language-0.3.0-Tutorial-ZH.mp4)
+
+## New syntax and file icon / 新语法与文件图标
+
+<img src="./mc1271-file.png" width="128" alt="MC1271 source file icon">
+
+- `const` declares an immutable binding; `let` remains mutable.
+- `for (init; condition; step)`, `repeat (count)`, `break`, `continue`, `else if`, and `+= -= *= /= %=` are supported. Loop variables declared in the initializer are scoped to the loop. `continue` in a `for` still performs the update. `repeat` evaluates its count once.
+- Open `examples/tutorial.mc1271` in Studio and press F5 to see `Score: 24`. The example asserts the output calculation with the SDK.
+- The installer offers an optional .mc1271 association for the current user. It gives the format its own multiresolution Explorer icon and registers Studio in Open with, without replacing an existing handler. Assets include the original editable SVG, PNG, and seven-size ICO. There is no automatic updater.
 
 ## Install and run / 安装与运行
 
