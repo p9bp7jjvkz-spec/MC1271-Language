@@ -1,2 +1,3 @@
-f2dbb6e6358871f7c15526d0cefac0b853c611989e6ab30b5da00e14693d9eb5  MC1271-Language-0.1.0-Source.zip
-0a60c82ef0639639cb63c6a27c3adefc497b0150b2773646b7b39c32007ec995  MC1271-Language-0.1.0-Windows-x64.zip
+3e6faae69befe882cca2b1fa0f9138503b5a68f3d7add77f6c10e7a2fe0e64ef  MC1271-Language-0.2.0-Installer.zip
+5aa2c8b986aa34337ae11559d8ed470191c8aeebe632e786b65126f6e1f0f029  MC1271-Language-0.2.0-Source.zip
+fe888561a11314db2136afdb8c11324c65fca9d61fb11e3de2e0a89487d5f355  MC1271-Language-0.2.0-Windows-x64.zip
