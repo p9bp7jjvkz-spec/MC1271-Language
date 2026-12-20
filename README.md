@@ -1,4 +1,15 @@
-# MC1271 Language 0.4.0
+# MC1271 Languages
+
+**[下载最新版 / Download the latest release](https://github.com/p9bp7jjvkz-spec/MC1271-Language/releases/latest)**（Windows x64）
+
+- **Setup.exe**：当前用户的独立安装器，不调用 MSI。 Standalone per-user setup, not an MSI wrapper.
+- **MSI**：独立的全机安装包，需要管理员权限。 Separate all-users Windows Installer package.
+
+二选一。Studio 需要 **.NET 10 Desktop Runtime x64**。从 0.4 升级需先手动安装一次；0.5 起可在「更新」开启托盘通知，EXE 可选自动安装，MSI 仅提醒。自行编译请选 Releases 附件里的完整 **MC1271-Languages-…-Source.zip**，不是 GitHub 自动生成的源码快照。
+
+## 历史版本 / Archive: 0.4.0
+
+> 以下为旧版资料，不是新版下载入口。 The 0.4 Setup.exe below wraps MSI.
 
 [**Download Setup.exe**](./MC1271-Languages-0.4.0-Setup.exe) · [Standalone signed MSI](./MC1271-Languages-0.4.0-x64.msi) · [Portable ZIP](./MC1271-Language-0.4.0-Windows-x64.zip) · [Source ZIP](./MC1271-Language-0.4.0-Source.zip)
 
